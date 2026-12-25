@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "snowchat",
+  "version": "1.1.0",
+  "name": "Snow Chat",
+  "description": "Snow and snowmen on the chat bar",
+  "environment": "client",
+  "entrypoints": { "client": ["snowchat.SnowChat"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
